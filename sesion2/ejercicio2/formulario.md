@@ -1,0 +1,1 @@
+    crea una pagina con 2 secciones, la seccion 1 contiene un formulario para datos personales incluido la foto(url) y un boton, en la seccion 2 debe visualizarse un div con formato de folio que reflejara vuestro curriculum, cuando se pulsa el boton el curriculum se actualiza con los datos del formulario
