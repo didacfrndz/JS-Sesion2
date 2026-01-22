@@ -4,20 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <style>
-        .contenedor {
-            display: flex;
-            gap: 20px;
-        }
-
-        .contenedor > div {
-            flex: 1;
-            border: 2px solid #000;
-            padding: 10px;
-        }
-
-    </style>
-        
+    
+        <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
     <h1>Flexbox Ejemplo</h1>
@@ -29,12 +17,12 @@
     <div>
         <div>
             <label for="nombre">Nombre completo*</label>
-            <input type="text" name="nombre" id="nombre" placeholder="Nombre y apellidos" required>
+            <input type="text" name="nombre" id="nombre" placeholder="Nombre y apellidos">
         </div>
 
         <div>
             <label for="dni">DNI/NIE*</label>
-            <input type="text" name="dni" id="dni" placeholder="00000000X" required>
+            <input type="text" name="dni" id="dni" placeholder="00000000X">
         </div>
 
         <div>
@@ -44,12 +32,12 @@
 
         <div>
             <label for="telefono">Teléfono de contacto*</label>
-            <input type="tel" name="telefono" id="telefono" placeholder="+34 600 000 000" required>
+            <input type="tel" name="telefono" id="telefono" placeholder="+34 600 000 000">
         </div>
 
         <div>
             <label for="fecha-nacimineto">Fecha de nacimiento*</label>
-            <input type="date" name="fecha-nacimineto" id="fecha-nacimineto" required>
+            <input type="date" name="fecha-nacimineto" id="fecha-nacimineto">
         </div>
 
         <div>
@@ -68,11 +56,12 @@
     <div>
         <div>
             <label>Turno preferente *</label>
-            <label><input type="radio" name="turno" value="manana" required> Mañana</label>
+            <label><input type="radio" name="turno" value="manana"> Mañana</label>
             <label><input type="radio" name="turno" value="tarde"> Tarde</label>
             <label><input type="radio" name="turno" value="indiferente"> Indiferente</label>
         </div>
     </div>
+
     <div>
         <label for="estudios-previos">Estudios previos</label>
         <select name="estudios-previos" id="estudios-previos">
@@ -85,34 +74,38 @@
             <option value="otros">Otros</option>
         </select>
     </div>
+
     <p>Preferencias y servicios adicionales</p>
+
     <div>
         <label for="horario-preferente">Franja horaria preferente de contacto</label>
         <input type="time" name="horario-preferente" id="horario-preferente">
     </div>
-    <div>
-        <div>
-            <label for="file-dni">Copia del DNI / NIE (PDF o imagen)</label>
-            <input type="file" name="file-dni" id="file-dni" accept=".pdf,image/*">
-        </div>
 
-    </div>
     <div>
         <div>
-            <button type="submit">Enviar solicitud</button>
+            <label for="fotoCarnet">Foto Carnet</label>
+            <input type="url" name="fotoCarnet" id="fotoCarnet" accept=".pdf,image/*">
+        </div>
+    </div>
+
+    <div>
+        <div>
+            <button id="btnEnviar" type="submit">Enviar Curriculum</button>
         </div>
     </div>
 
     <input type="hidden" name="origen-formulario" value="web-centro">
-        </form>
+
+</form>
+
 
         </div>
         <div>
             <h2>Curriculum</h2>
-            <div>
+            <div id="curriculum" class="curriculum">
                 
             </div>
-        </div>
     </div>
 
 
