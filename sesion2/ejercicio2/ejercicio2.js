@@ -24,13 +24,13 @@ console.log("Foto Carnet:", fotoCarnet.value);
 console.log("Turno Seleccionado:", turno);
 console.log("Estudios Previos:", estudiosPrevios.value);
 
-btnEnviar.addEventListener("click", cargarCurriculum); {
-    console.log("Formulario enviado");
-};
+btnEnviar.addEventListener("click", function (e) {
+  e.preventDefault();
+  console.log("Formulario enviado");
+  cargarCurriculum();
+});
 function cargarCurriculum() {
-    
-
-    curriculum.innerHTML = `<div class="zonaSuperior">
+  curriculum.innerHTML = `<div class="zonaSuperior">
                     <div>
                         <img id="fotoCarnetCurriculum" src="${fotoCarnet.value}" alt="Foto carnet">
                     </div>
